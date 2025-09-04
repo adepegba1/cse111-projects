@@ -1,0 +1,44 @@
+Second Report for a Student Chosen Project
+
+Do the following:
+
+1. In the table below, list the dates, amount of time spent, and
+description of the work that you did on your project. Follow the example
+that is in the first row of the table below. Include the time you spent
+doing any of the following:
+    a. discussing your project with your teacher, tutor, or fellow students
+    b. researching by reading articles and watching applicable videos
+    c. designing your project by drawing diagrams and other applicable documents
+    d. writing experimental code
+    d. writing code for your project
+    e. writing test functions
+    f. debugging your code
+    g. any other activity that helped you complete your project
+
+=============Example====================
+            Time Spent
+   Date       (hours)   Description of Work
+----------  ----------  -------------------------
+2021-12-03      2.5     Wrote two program functions and two test functions
+2021-12-03      .5      Watched video on 
+=============Example====================
+
+=============My Report====================
+            Time Spent
+   Date       (hours)   Description of Work
+----------  ----------  -------------------------
+2025-08-06      2       Wrote a psuedocode for the program
+2021-08-07      1.5     Watched videos on how to write in a csv file
+2025-08-08      3       Wrote all the functions in the program
+2021-08-09      1       Added comment and doc-string to the code
+2025-08-10      2       Corrected some part of the code to work efficiently
+2021-08-11      1.5     Discussed test function with a fellow student
+2025-08-12      2       Read about test functions and how to able to my program
+
+=============My Report====================
+
+
+
+2. In Canvas, submit this completed text file, your Python program, your
+Python test file, and any project data files such as .txt and .csv files and
+link to video walkthrough if needed.

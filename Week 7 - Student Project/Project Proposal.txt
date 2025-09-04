@@ -1,0 +1,51 @@
+CSE 111 Proposal for a Student Chosen Program
+
+    (This is a proposal. All proposals are written with our best
+    knowledge at the beginning of a project. As we progress from the
+    beginning to the end of a project, we gain more knowledge, and we
+    change some of our proposed ideas. This is part of completing any
+    project and is fine.  However, we still must write a proposal so
+    that our teachers or supervisors know what we intend to do. Please
+    answer each of the following questions to the best of your
+    knowledge.)
+
+1. What is the title of your program?
+	EXPENSES TRACKER WITH BUDGET ALERTS
+
+2. What real-world problem will your program address or help to solve?
+	The program will help small businesses records daily expenses, categorize them, alerts users when spending exceeds budget
+
+3. What will you learn from developing this program?
+	I will learn how to write multiple functions that perform a single task
+
+4. What Python modules will your program use?
+	csv, pytest, datetime, open
+
+    (Some examples are: csv, datetime, functools, matplotlib, math,
+    pandas, pytest, random, requests, and tkinter.)
+
+5. List the names of functions you will need?
+	add_expense(amount, category, description, date): Adds a new expenses to the database
+	load_expenses(): Loads expense records from a file
+	save_expenses(data): Saves the full expense list to a file
+	get_total_expenses(data): Retruns total amount spent
+	get_category_summary(data): Returns total spending per category
+	check_budget_alerts(category_totals, budget_limits): Compares spending with budget limits and prints alerts
+	export_to_csv(data, filename): Exports expense list to CSV format
+	main(): Runs the command-line interface for the tracker
+
+    (Remember that the most reusable functions don't get user input and
+    don't print results but instead have parameters and return a result.
+    Functions that get user input and print results are important and do
+    useful work but are not easily reusable.)
+
+    (Remember also that it's hard to test functions that get user input
+    and print results. It's easy to test functions that don't get user
+    input and don't print results but instead have parameters and return
+    a result. Therefore, you should write most of your program functions
+    to have parameters and return a result.)
+
+6. List the names of the test functions you will write.
+	test_check_buget_alerts()
+	test_get_total_expenses()
+
